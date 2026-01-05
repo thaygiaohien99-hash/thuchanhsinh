@@ -1,0 +1,5 @@
+{
+  "name": "Thống Kê Tiết Dạy Thực Hành Sinh Học",
+  "description": "Ứng dụng quản lý và thống kê các tiết dạy thực hành môn Sinh Học dành cho giáo viên THPT, hỗ trợ phân tích dữ liệu qua Gemini AI.",
+  "requestFramePermissions": []
+}
